@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🚀 My Smart Portfolio</h1>
+    <button onclick="toggleTheme()">🌙 Toggle Dark/Light</button>
+    <button onclick="toggleRecruiterMode()">🎯 Recruiter Mode</button>
+  </header>
+
+  <!-- Chatbot -->
+  <section id="chatbot">
+    <h2>💬 Chat with Me</h2>
+    <div id="chat-window"></div>
+    <input id="chat-input" type="text" placeholder="Ask about skills, projects, contact..." />
+    <button onclick="sendMessage()">Send</button>
+  </section>
+
+  <!-- Gamified Skills -->
+  <section id="skills">
+    <h2>🎮 Unlock My Skills</h2>
+    <div class="drop-zone" id="drop-zone">Drop JavaScript logo here</div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" 
+         draggable="true" id="js-icon" width="80">
+  </section>
+
+  <!-- Live Code Runner -->
+  <section id="playground">
+    <h2>⚡ Live Code Playground</h2>
+    <textarea id="code-input">&lt;h2&gt;Hello Recruiter!&lt;/h2&gt;</textarea>
+    <button onclick="runCode()">Run</button>
+    <iframe id="output"></iframe>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <h2>📄 Resume</h2>
+    <div id="resume-content">
+      <h3>Your Name</h3>
+      <p>Email: your.harshkatyan02@gmail.com</p>
+      <p>Skills: HTML, CSS, JavaScript, React js </p>
+      <p>Projects: Smart Portfolio, Todo App, Weather Dashboard</p>
+    </div>
+    <button onclick="downloadResume()">⬇ Download Resume</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
